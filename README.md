@@ -34,7 +34,9 @@ For one project only, copy it to `.claude/skills/` inside that project instead.
 
 ## Keeping it current
 
-The catalog records the date it was last compared with Wikipedia (see "Guide snapshot" at the bottom of `SKILL.md`). Updates arrive as pull requests titled "Update AI writing signs from Wikipedia (date)". Pull the repo again to get them.
+You decide how often your copy checks Wikipedia for new signs. The first time you use the skill, Claude asks whether you want automatic checks weekly, monthly, quarterly or never, and sets up a scheduled task for the interval you pick. You can also ask at any time: "check the Wikipedia guide for new AI signs".
+
+The catalog records the date it was last compared with Wikipedia (see "Guide snapshot" at the bottom of `SKILL.md`). Updates to this repository arrive as pull requests titled "Update AI writing signs from Wikipedia (date)". Pull the repo again to get them.
 
 ## Credit and license
 

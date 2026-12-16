@@ -77,7 +77,7 @@ Run this when the person asks, or when a scheduled check fires.
 
 ### Scheduling the check
 
-When the person first sets up this skill, or asks about automatic updates, ask how often they want the check: **weekly, monthly or quarterly**. Then create a scheduled task that runs Job 2 at that interval, and tell them the schedule in their time zone. Do not pick an interval for them.
+Each person who installs this skill decides how often it checks for updates. The first time the skill is used, and whenever the person asks about updates, ask once whether they want automatic checks and how often: **weekly, monthly, quarterly, or never** (they can always ask for a check by hand). Then, if they chose an interval, create a scheduled task that runs Job 2 at that interval and tell them the schedule in their time zone. Do not pick an interval for them, and do not ask again once they have answered unless they bring it up.
 
 ---
 
