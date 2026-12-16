@@ -5,6 +5,7 @@ A Claude skill that rewrites your writing so it no longer shows the signs of AI 
 ## What it does
 
 - **Rewrite:** give Claude a draft and ask it to "remove the AI signs", "make this sound human" or "de-AI this". It finds each sign (puffed-up significance, AI vocabulary, rule of three, "not just X but Y", vague "associated with", hedging disclaimers, leftover chatbot lines, placeholders, Markdown debris, tracking parameters in links and more), fixes the underlying problem rather than swapping words, and tells you what it changed.
+- **Documents:** point it at a Word, PowerPoint, Excel, PDF or OpenDocument file, or a Google Doc, Slides or Sheet (with the Google connector). It reads everything (tables, footnotes, comments, speaker notes), says where each sign is, and writes a "-humanized" copy that keeps your formatting, using tracked changes or suggestions where possible. The original is never overwritten unless you ask.
 - **Check only:** ask "does this sound like AI?" to get a list of signs with the exact phrases, without a rewrite.
 - **Update:** ask it to "check the Wikipedia guide for new AI signs". It compares the live guide with its catalog, adds new signs, and opens a pull request here (or proposes the change to your saved skill).
 
