@@ -8,6 +8,8 @@ A Claude skill that rewrites your writing so it no longer shows the signs of AI 
 - **Check only:** ask "does this sound like AI?" to get a list of signs with the exact phrases, without a rewrite.
 - **Update:** ask it to "check the Wikipedia guide for new AI signs". It compares the live guide with its catalog, adds new signs, and opens a pull request here (or proposes the change to your saved skill).
 
+**Languages:** English, plus Spanish (español). The structural signs (puffed-up significance, rule of three, chatbot lines, disclaimers and so on) work in any language; the word lists are per language and need a source. Contributions for other languages are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 It also avoids the tells that over-correcting creates, such as stripping every dash until the text has nothing but commas and periods.
 
 ## Files

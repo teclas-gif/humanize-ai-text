@@ -6,6 +6,7 @@ Thanks for helping keep this skill useful. Most contributions fall into one of t
 - **A false positive**: the skill "fixed" something that was fine, or made the text worse.
 - **A missed sign**: AI-sounding text that the skill left alone.
 - **A better fix**: clearer instructions for how to rewrite a sign.
+- **Another language**: a word list and local patterns for a language other than English or Spanish. Add it under "Other languages" in the same format as the Spanish section, with a source for every word list (a Wikipedia guide in that language, or research). Don't just translate the English list.
 - **Docs**: install steps for another tool, typo fixes, translations of the README.
 
 ## Before you start
