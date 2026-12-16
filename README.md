@@ -1,4 +1,4 @@
-# Remove AI writing signs
+# Humanize AI text
 
 A Claude skill that rewrites your writing so it no longer shows the signs of AI writing listed in Wikipedia's guide [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (WP:AISIGNS), and that can check the guide for new signs and update itself.
 
@@ -23,9 +23,9 @@ skills/remove-ai-writing-signs/
 **Claude Code:** copy the folder into your skills directory.
 
 ```bash
-git clone https://github.com/teclas-gif/remove-ai-writing-signs.git
+git clone https://github.com/teclas-gif/humanize-ai-text.git
 mkdir -p ~/.claude/skills
-cp -r remove-ai-writing-signs/skills/remove-ai-writing-signs ~/.claude/skills/
+cp -r humanize-ai-text/skills/remove-ai-writing-signs ~/.claude/skills/
 ```
 
 For one project only, copy it to `.claude/skills/` inside that project instead.

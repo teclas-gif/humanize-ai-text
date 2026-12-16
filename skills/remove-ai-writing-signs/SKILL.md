@@ -12,7 +12,7 @@ The skill has two jobs:
 1. **Rewrite** the person's text (the default).
 2. **Update** the catalog when the Wikipedia guide changes (when asked, or when a scheduled check runs).
 
-The shared copy of this skill lives on GitHub in teclas-gif/remove-ai-writing-signs (skills/remove-ai-writing-signs/SKILL.md).
+The shared copy of this skill lives on GitHub in teclas-gif/humanize-ai-text (skills/remove-ai-writing-signs/SKILL.md).
 
 ## Job 1: Rewrite
 
