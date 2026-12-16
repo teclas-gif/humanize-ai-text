@@ -38,8 +38,33 @@ You decide how often your copy checks Wikipedia for new signs. The first time yo
 
 The catalog records the date it was last compared with Wikipedia (see "Guide snapshot" at the bottom of `SKILL.md`). Updates to this repository arrive as pull requests titled "Update AI writing signs from Wikipedia (date)". Pull the repo again to get them.
 
-## Credit and license
+## Contributing
 
-The list of signs is adapted from [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by the editors of WikiProject AI Cleanup, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This repository is shared under the same license.
+Contributions are welcome: new signs from the Wikipedia guide, better fixes, reports of bad rewrites, and docs. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-The guide itself warns that these are observations, not proof: humans use many of these patterns too, and AI detectors and human judges both make mistakes.
+- Found a problem or a missing sign? [Open an issue](https://github.com/teclas-gif/humanize-ai-text/issues/new/choose).
+- Want to change the skill? Fork the repo, make your change on a branch, and open a pull request.
+
+## Forking and making your own version
+
+You're free to fork this repo and adapt the skill: change the tone rules, add signs for your field, translate it, or bundle it with other skills. If you share your version:
+
+- Keep the credit to Wikipedia and to this repository.
+- Release your changes under CC BY-SA 4.0 (the "share alike" part of the license).
+- Say what you changed, for example in your README.
+- Give your skill a different name if it behaves differently, so people don't confuse the two.
+
+## License
+
+This project is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](LICENSE). The catalog of signs is adapted from [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), written by Wikipedia contributors (WikiProject AI Cleanup) and published under the same license.
+
+You may copy, share and change this work, including for commercial use, as long as you:
+
+- **Give credit**: name this repository and Wikipedia's "Signs of AI writing" page, link to the license, and say if you made changes. For example: *"Based on humanize-ai-text by teclas-gif (https://github.com/teclas-gif/humanize-ai-text) and Wikipedia:Signs of AI writing, CC BY-SA 4.0."*
+- **Share alike**: release what you build from it under CC BY-SA 4.0 too.
+
+This is a summary, not legal advice; the [license text](https://creativecommons.org/licenses/by-sa/4.0/legalcode) is what counts.
+
+## A note on fairness
+
+The Wikipedia guide itself warns that these are observations, not proof. People use many of these patterns too, and both AI detectors and human judges make mistakes. Use this skill to improve your own writing, not to accuse someone else of using AI.
