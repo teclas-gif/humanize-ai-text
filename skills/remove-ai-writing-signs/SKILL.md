@@ -1,6 +1,6 @@
 ---
 name: remove-ai-writing-signs
-description: Rewrite a draft so it no longer shows the signs of AI writing listed in Wikipedia's "Signs of AI writing" guide, and keep that list current by checking the guide for changes. Use when asked to humanize, de-AI, clean up or make writing sound human, or to update the list of AI signs.
+description: Rewrite a draft so it no longer shows the signs of AI writing from Wikipedia's Signs of AI writing guide, and update that list from the guide. Use to humanize, de-AI or check writing.
 ---
 
 # Remove AI writing signs
@@ -11,6 +11,8 @@ The skill has two jobs:
 
 1. **Rewrite** the person's text (the default).
 2. **Update** the catalog when the Wikipedia guide changes (when asked, or when a scheduled check runs).
+
+The shared copy of this skill lives on GitHub in teclas-gif/remove-ai-writing-signs (skills/remove-ai-writing-signs/SKILL.md).
 
 ## Job 1: Rewrite
 
