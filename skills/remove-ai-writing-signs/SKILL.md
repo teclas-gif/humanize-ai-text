@@ -31,6 +31,7 @@ The shared copy of this skill lives on GitHub in teclas-gif/humanize-ai-text (sk
    - The rewritten text, ready to paste.
    - A short list of what you changed, grouped by sign name (for example "Rule of three: 4 places"). Keep it brief.
    - Anything you could not fix without the person's input (a missing fact, a doubtful citation, a placeholder to fill).
+   - If the rewrite is much shorter than the original, say so in one line: the cut text was padding with no facts in it. Offer to expand it if the person gives you the real details. Never pad it back out yourself.
 
 If the person only asks "does this sound like AI?", do steps 1 to 3 and report the signs with the exact phrases, without rewriting.
 
