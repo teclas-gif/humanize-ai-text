@@ -193,7 +193,7 @@ One or two may be chance; many, repeatedly, is one of the strongest tells. Take 
 ### C3. Em dashes **[Old]**, and the opposite problem
 - **Looks like:** many em dashes, often with spaces around them ( — ), used for punchy emphasis where a person would use a comma, colon or parentheses. Claude still overuses them.
 - **The newer sign:** since late 2026 some models never use dashes, and fall back on only commas and periods, so punctuation becomes unusually uniform.
-- **Fix:** cut most dashes, replacing them with whatever punctuation fits each spot, and keep a natural mix. Do not leave the text with nothing but commas and periods.
+- **Fix:** cut most dashes, replacing them with whatever punctuation fits each spot, and keep a natural mix. Do not leave the text with nothing but commas and periods. (In Spanish the raya is correct for asides: see "Other languages".)
 
 ### C4. Elegant variation **[Old]**
 - **Looks like:** the same thing called by a new name every time ("Soviet artistic constraints", "non-conformist artists", "their creativity").
