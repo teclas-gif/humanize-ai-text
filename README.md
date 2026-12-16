@@ -6,7 +6,11 @@ A Claude skill that rewrites your writing so it no longer shows the signs of AI 
 
 - **Rewrite:** give Claude a draft and ask it to "remove the AI signs", "make this sound human" or "de-AI this". It finds each sign (puffed-up significance, AI vocabulary, rule of three, "not just X but Y", vague "associated with", hedging disclaimers, leftover chatbot lines, placeholders, Markdown debris, tracking parameters in links and more), fixes the underlying problem rather than swapping words, and tells you what it changed.
 - **Documents:** point it at a Word, PowerPoint, Excel, PDF or OpenDocument file, or a Google Doc, Slides or Sheet (with the Google connector). It reads everything (tables, footnotes, comments, speaker notes), says where each sign is, and writes a "-humanized" copy that keeps your formatting, using tracked changes or suggestions where possible. The original is never overwritten unless you ask.
-- **Check only:** ask "does this sound like AI?" to get a list of signs with the exact phrases, without a rewrite.
+- **Check only, with a score:** ask "does this sound like AI?" or "score this" to get a 0 to 10 sign score, the text with each sign highlighted, and the top three fixes. The score counts patterns; it is never presented as proof of who wrote the text.
+- **Keep my voice:** share one to three samples of your own writing and the rewrite matches your sentence length, punctuation habits, formality and regional Spanish.
+- **Tone presets:** email, LinkedIn or social post, report, academic. Each knows what's normal in that genre and which extra clichés to cut.
+- **Batch mode:** point it at a folder. It lists the files, asks before big jobs, writes copies into a `humanized` subfolder, and gives you a summary table.
+- **Shareable report:** a before/after report with scores, a change table, open questions and a fairness note, for a team, a client or a class.
 - **Update:** ask it to "check the Wikipedia guide for new AI signs". It compares the live guide with its catalog, adds new signs, and opens a pull request here (or proposes the change to your saved skill).
 
 **Languages:** English, plus Spanish (español). The structural signs (puffed-up significance, rule of three, chatbot lines, disclaimers and so on) work in any language; the word lists are per language and need a source. Contributions for other languages are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).

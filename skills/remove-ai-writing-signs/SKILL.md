@@ -1,6 +1,6 @@
 ---
 name: remove-ai-writing-signs
-description: Rewrite a draft so it no longer shows the signs of AI writing from Wikipedia's Signs of AI writing guide, and update that list from the guide. Use to humanize, de-AI or check writing in English or Spanish, pasted or in Word, PowerPoint, Excel, PDF or Google files.
+description: Find and remove signs of AI writing (from Wikipedia's guide) in English or Spanish text, Office or Google files, or whole folders. Scores text, keeps your voice, tone presets, shareable reports.
 ---
 
 # Remove AI writing signs
@@ -33,7 +33,9 @@ The shared copy of this skill lives on GitHub in teclas-gif/humanize-ai-text (sk
    - Anything you could not fix without the person's input (a missing fact, a doubtful citation, a placeholder to fill).
    - If the rewrite is much shorter than the original, say so in one line: the cut text was padding with no facts in it. Offer to expand it if the person gives you the real details. Never pad it back out yourself.
 
-If the person only asks "does this sound like AI?", do steps 1 to 3 and report the signs with the exact phrases, without rewriting.
+If the person only asks "does this sound like AI?", use check-only mode (below) instead of rewriting.
+
+Options the person can combine with a rewrite: their own voice, a tone preset, a whole folder, and a shareable report. Each is described below.
 
 ### Documents: Office files, PDFs and Google files
 
@@ -57,6 +59,90 @@ Point to where each sign is: the heading or page for documents, the slide number
 - **Presentations:** rewrite slide text and speaker notes. Keep text short enough to fit the same box; if a rewrite is longer, shorten it rather than let it overflow.
 - **Editing a Google file in place:** ask first, because others may be working in it. Making a copy needs no permission.
 - After writing the copy, open it again and check that the text changed, the formatting survived and nothing was lost. Compare each changed passage with the original and make sure no new fact, name, platform or detail slipped in: when a passage has no facts left, delete it or leave a comment, don't fill it.
+
+### Check-only mode (score and highlights)
+
+Use this when the person asks "does this sound like AI?", "check this", "score this", or wants to see the signs without a rewrite. Do steps 1 to 3, then report:
+
+1. **Sign score**, from 0 to 10, with a one-line reason. Work it out like this:
+   - Count every sign you found (each phrase counts once) and the number of words.
+   - Density = signs per 100 words. Score 0 to 2 when density is under 1; 3 to 4 for 1 to 2; 5 to 6 for 2 to 4; 7 to 8 for 4 to 6; 9 to 10 above 6.
+   - Add 1 (up to 10) if the signs come from four or more different catalog groups (A to F), because a mix of kinds is a stronger pattern than one habit repeated.
+   - Chatbot lines left in by mistake (D1, D3) or tracking links (E5) are close to proof that a chatbot was involved, so name them first.
+2. **Label:** 0 to 2 "Reads human", 3 to 4 "A few signs", 5 to 6 "Noticeable", 7 to 8 "Strong", 9 to 10 "Very strong".
+3. **Highlighted text:** quote the text with each sign marked like this: ==phrase== [B1 AI vocabulary]. For long documents, show the marked passages with their location instead of the whole text.
+4. **Top fixes:** the three changes that would lower the score most.
+
+Always add this line to a score: "This score counts writing patterns from Wikipedia's list. It is not proof that AI wrote the text: people use these patterns too, and AI text can avoid them." Never call the score a probability or say who wrote the text.
+
+### Keep my voice
+
+When the person shares a sample of their own writing (or asks you to match how they write), rewrite in their voice, not in a generic "human" voice.
+
+1. Ask for one to three samples they wrote **without AI**, ideally 300 words or more in total and in the same language and kind of text. Old emails, posts or essays work well.
+2. Read the samples and note their voice:
+   - Sentence length and how much it varies; paragraph length.
+   - Punctuation habits (dashes, parentheses, semicolons, exclamation marks, ellipses), contractions, capitalization.
+   - Words and phrases they reuse, how they open and close, how formal they are, how they address the reader (in Spanish: *tú, usted* or *vos*), regional variety.
+   - Humor, hedging, directness, use of "I" and "we".
+3. Rewrite the draft so it fixes the signs **and** sounds like the samples. Match the habits, not the content: never copy sentences, facts or private details from the samples into the draft.
+4. If the samples themselves show signs from the catalog, keep the voice but still fix those signs, and mention it.
+5. Show the voice notes (a short list) with the rewrite, so the person can correct them. If memory is available and the person agrees, save the voice notes (not the samples) for next time.
+
+### Tone presets
+
+When the person names the kind of text, or it is obvious, apply that preset on top of the catalog. These presets are style guidance written for this skill, not part of the Wikipedia guide. Each says what is normal in that genre (so don't "fix" it) and what extra signs to look for.
+
+**Email**
+- Normal: a greeting and a sign-off, short paragraphs, a direct ask, a list when there are several items.
+- Signs to cut: "I hope this email finds you well", "I wanted to reach out", "I just wanted to circle back", "Please don't hesitate to reach out", "Looking forward to hearing from you" stacked with "Thanks in advance", restating the request at the end. Spanish: *Espero que este correo te encuentre bien*, *No dudes en contactarme*, *Quedo atento/a a tus comentarios* stacked with other closings.
+- Aim: the ask in the first two lines, then only what the reader needs to act.
+
+**LinkedIn and social posts**
+- Normal: first person, a personal story, short paragraphs, a question at the end.
+- Signs to cut: a one-line hook followed by a stack of one-sentence paragraphs; "I'm thrilled/humbled to announce"; "Here's what I learned:" with an emoji or bold-header list; "Let that sink in."; "Agree?"; a rule-of-three lesson list; hashtag blocks of more than three.
+- Aim: one concrete story or fact, told in normal paragraphs, ending when the point is made.
+
+**Report or business document**
+- Normal: headings, an executive summary, tables, bullet lists of findings, neutral tone.
+- Signs to cut: "Key takeaways" lists with bold inline headers for every point, "In today's fast-paced landscape" openers, "leverage", "robust", "actionable insights", a "Conclusion" that repeats the summary, a "Challenges and future outlook" section with no data.
+- Aim: findings with numbers and owners; each heading earns its place.
+
+**Academic writing**
+- Normal: careful hedging ("suggests", "may", "appears to"), citations, formal register, a conclusion section, field-specific terms. Do not strip these.
+- Signs to cut: the vocabulary that studies measured in post-2022 abstracts (delve, underscore, intricate, pivotal, showcase, meticulous, notably, comprehensive); "plays a crucial role in"; "sheds light on"; "paving the way for"; "a growing body of literature" without citations; claims of novelty or significance with nothing behind them. Spanish: the S1 and S2 lists below.
+- Aim: precise claims tied to sources. Never add, remove or change a citation.
+
+### More on slides and spreadsheets
+
+Additions to the document rules above:
+
+- **PowerPoint and Google Slides:** check slide titles, body text, text in tables, grouped shapes and SmartArt, chart titles and labels, image alt text, and speaker notes. Slide masters and layouts: report signs there but don't edit them unless asked, because the change hits every slide. Signs that show across a deck: every slide titled in the same "X: Y" pattern, every slide ending with a "Key takeaway", a bold-header list on every slide, an emoji on every title. Report the slide number for each sign.
+- **Excel and Google Sheets:** check every sheet, cell notes and comments, data-validation messages, and chart titles. Before changing any text cell, check that no formula, lookup, filter, pivot table or script uses it as a key or label (for example a VLOOKUP or XLOOKUP on that text, or a category name a chart groups by). If it might, report the sign instead of editing. Keep merged cells, cell formats and column widths. Report sheet and cell (for example "Summary!B4").
+
+### Batch mode (a whole folder)
+
+When the person points to a folder (on their computer, in Google Drive, or a set of attached files):
+
+1. **List first.** Show the files you found: name, type, size, and which ones you can read (Word, PowerPoint, Excel, PDF, OpenDocument, text, Markdown, Google files). Skip and name the rest (images, encrypted or password-protected files, very large files). Look only one level deep unless the person says to include subfolders.
+2. **Confirm before a big job.** If there are more than 20 files or more than about 50 pages in total, say how many and ask before starting. Ask which mode they want: check-only for every file, or rewrite every file.
+3. **Never overwrite.** Write rewritten copies into a new subfolder named `humanized` (Google Drive: a new folder "<folder name> (humanized)"), keeping the same file names and subfolder structure.
+4. **Process every file** with the same mode, voice and tone preset. If a file fails, note why and go on.
+5. **Summarize** in one table: file, words, score before, score after (rewrite mode), number of changes, items that need the person's input. Then list the files that need attention most. Offer the shareable report (below) for the whole batch.
+
+### Shareable before/after report
+
+When the person wants to share results (with a team, a class, a client), make a report. Use the document tool the person has (for example a Claude doc, a Google Doc or a Word file); otherwise write a Markdown or HTML file.
+
+The report contains:
+1. **Header:** title, date, what was checked (file names or "pasted text"), language, mode and tone preset, and the line "Based on Wikipedia's 'Signs of AI writing' (CC BY-SA 4.0)".
+2. **Summary:** score before and after, number of signs by catalog group (A to F), and the three most common signs.
+3. **Before and after:** the full text side by side, or for long documents the changed passages only, each with its location.
+4. **Change table:** location, before, after, sign name.
+5. **Needs input:** missing sources, placeholders, claims that need checking.
+6. **Fairness note:** "These signs are writing patterns, not proof of AI use. People write this way too. Use this report to improve writing, not to accuse anyone."
+
+For teachers and reviewers: the report is about the text, not the person. Don't put the writer's name in it unless the person asks, and don't add a verdict such as "AI-written". Include only text the person has the right to share.
 
 ### Do not create new signs
 
