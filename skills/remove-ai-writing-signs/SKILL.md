@@ -1,6 +1,6 @@
 ---
 name: remove-ai-writing-signs
-description: Find and remove signs of AI writing (from Wikipedia's guide) in English or Spanish text, Office or Google files, or whole folders. Scores text, keeps your voice, tone presets, shareable reports.
+description: Find and remove signs of AI writing (from Wikipedia's guide) in English or Spanish text, Office or Google files, or whole folders. Gives a Human score (10 = reads human), keeps your voice, tone presets, shareable reports.
 ---
 
 # Remove AI writing signs
@@ -60,21 +60,20 @@ Point to where each sign is: the heading or page for documents, the slide number
 - **Editing a Google file in place:** ask first, because others may be working in it. Making a copy needs no permission.
 - After writing the copy, open it again and check that the text changed, the formatting survived and nothing was lost. Compare each changed passage with the original and make sure no new fact, name, platform or detail slipped in: when a passage has no facts left, delete it or leave a comment, don't fill it.
 
-### Check-only mode (score and highlights)
+### Check-only mode (Human score and highlights)
 
 Use this when the person asks "does this sound like AI?", "check this", "score this", or wants to see the signs without a rewrite. Do steps 1 to 3, then report:
 
-1. **Sign score**, from 0 to 10, with a one-line reason. Work it out like this:
+1. **Human score**, from 0 to 10, where **10 means the text reads fully human** (no signs found) and **0 means it is full of AI signs**. Higher is better. Give a one-line reason. Work it out like this:
    - Count every sign you found (each phrase counts once) and the number of words.
-   - Density = signs per 100 words. Score 0 to 2 when density is under 1; 3 to 4 for 1 to 2; 5 to 6 for 2 to 4; 7 to 8 for 4 to 6; 9 to 10 above 6.
-   - Add 1 (up to 10) if the signs come from four or more different catalog groups (A to F), because a mix of kinds is a stronger pattern than one habit repeated.
+   - Density = signs per 100 words. Human score 9 to 10 when density is under 1; 7 to 8 for 1 to 2; 5 to 6 for 2 to 4; 3 to 4 for 4 to 6; 0 to 2 above 6. Within each band, give the higher number when the density is at the low end.
+   - Take 1 off (not below 0) if the signs come from four or more different catalog groups (A to F), because a mix of kinds is a stronger pattern than one habit repeated.
    - Chatbot lines left in by mistake (D1, D3) or tracking links (E5) are close to proof that a chatbot was involved, so name them first.
-2. **Label:** 0 to 2 "Reads human", 3 to 4 "A few signs", 5 to 6 "Noticeable", 7 to 8 "Strong", 9 to 10 "Very strong".
+2. **Label:** 9 to 10 "Reads human", 7 to 8 "A few signs", 5 to 6 "Noticeable signs", 3 to 4 "Strong signs", 0 to 2 "Very strong signs". Always write the score as "Human score: N/10" so nobody reads it backwards.
 3. **Highlighted text:** quote the text with each sign marked like this: ==phrase== [B1 AI vocabulary]. For long documents, show the marked passages with their location instead of the whole text.
-4. **Top fixes:** the three changes that would lower the score most.
+4. **Top fixes:** the three changes that would raise the Human score most.
 
-Always add this line to a score: "This score counts writing patterns from Wikipedia's list. It is not proof that AI wrote the text: people use these patterns too, and AI text can avoid them." Never call the score a probability or say who wrote the text.
-
+Always add this line to a score: "The Human score counts writing patterns from Wikipedia's list. It is not proof of who wrote the text: people use these patterns too, and AI text can avoid them." Never call the score a probability or say who wrote the text.
 ### Keep my voice
 
 When the person shares a sample of their own writing (or asks you to match how they write), rewrite in their voice, not in a generic "human" voice.
@@ -128,7 +127,7 @@ When the person points to a folder (on their computer, in Google Drive, or a set
 2. **Confirm before a big job.** If there are more than 20 files or more than about 50 pages in total, say how many and ask before starting. Ask which mode they want: check-only for every file, or rewrite every file.
 3. **Never overwrite.** Write rewritten copies into a new subfolder named `humanized` (Google Drive: a new folder "<folder name> (humanized)"), keeping the same file names and subfolder structure.
 4. **Process every file** with the same mode, voice and tone preset. If a file fails, note why and go on.
-5. **Summarize** in one table: file, words, score before, score after (rewrite mode), number of changes, items that need the person's input. Then list the files that need attention most. Offer the shareable report (below) for the whole batch.
+5. **Summarize** in one table: file, words, Human score before, Human score after (rewrite mode), number of changes, items that need the person's input. Then list the files that need attention most. Offer the shareable report (below) for the whole batch.
 
 ### Shareable before/after report
 
@@ -136,7 +135,7 @@ When the person wants to share results (with a team, a class, a client), make a 
 
 The report contains:
 1. **Header:** title, date, what was checked (file names or "pasted text"), language, mode and tone preset, and the line "Based on Wikipedia's 'Signs of AI writing' (CC BY-SA 4.0)".
-2. **Summary:** score before and after, number of signs by catalog group (A to F), and the three most common signs.
+2. **Summary:** Human score before and after (10 = reads fully human), number of signs by catalog group (A to F), and the three most common signs.
 3. **Before and after:** the full text side by side, or for long documents the changed passages only, each with its location.
 4. **Change table:** location, before, after, sign name.
 5. **Needs input:** missing sources, placeholders, claims that need checking.

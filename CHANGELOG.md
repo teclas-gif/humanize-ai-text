@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (later)
+
+- The check-only score is now a **Human score**: 10 means the text reads fully human, 0 means it is full of AI signs. Higher is better, so it's easier to read. Reports and batch summaries use the same scale.
+
 ## 2026-12-16
 
 First public version.
