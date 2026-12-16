@@ -7,6 +7,8 @@ Thanks for helping keep this skill useful. Most contributions fall into one of t
 - **A missed sign**: AI-sounding text that the skill left alone.
 - **A better fix**: clearer instructions for how to rewrite a sign.
 - **Another language**: a word list and local patterns for a language other than English or Spanish. Add it under "Other languages" in the same format as the Spanish section, with a source for every word list (a Wikipedia guide in that language, or research). Don't just translate the English list.
+- **A tone preset**: a new genre (for example cover letters, product descriptions, school essays) with what is normal in it and which clichés to cut. Presets are style guidance, so say what they're based on.
+- **Document handling**: a file type or a part of a file the skill misses (for example text in a format it doesn't read yet).
 - **Docs**: install steps for another tool, typo fixes, translations of the README.
 
 ## Before you start
@@ -40,7 +42,8 @@ There's no automated test suite. Before opening a pull request:
 1. Install your version of the skill (see the README).
 2. Run it on at least two short samples: one written by a chatbot and one written by a person.
 3. Check that the chatbot sample loses the signs and that the human sample isn't damaged or flattened.
-4. Paste a short before/after in the pull request. Don't include private or copyrighted text you don't have the right to share.
+4. If you changed check-only mode, the presets or document handling, also test that part: score a sample, use the preset on a matching text, or run it on a small file and check that the formatting survived and the original was not overwritten.
+5. Paste a short before/after in the pull request. Don't include private or copyrighted text you don't have the right to share.
 
 ## Commit messages
 

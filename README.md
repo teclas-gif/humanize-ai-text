@@ -17,12 +17,39 @@ A Claude skill that rewrites your writing so it no longer shows the signs of AI 
 
 It also avoids the tells that over-correcting creates, such as stripping every dash until the text has nothing but commas and periods.
 
+## Example prompts
+
+| You want | Say something like |
+|---|---|
+| Rewrite pasted text | "Remove the AI signs from this: ..." |
+| A score without changes | "Does this sound like AI? Score it." |
+| Your own voice | "Rewrite this in my voice. Here are two emails I wrote: ..." |
+| A tone preset | "Fix this LinkedIn post" / "Clean up this academic abstract" |
+| A file | "Humanize report.docx" / "Check the speaker notes in deck.pptx" |
+| A Google file | "Check my Google Doc 'Q3 plan' and suggest edits" |
+| A whole folder | "Check every file in my Proposals folder, score only" |
+| A report to share | "Make a before/after report I can send to my team" |
+| An update | "Check the Wikipedia guide for new AI signs" |
+
+En español funciona igual: *"Quita las señales de IA de este texto"*, *"¿Esto suena a IA? Dale una puntuación"*, *"Revisa todos los archivos de esta carpeta"*.
+
+## What you need
+
+- Any Claude app or Claude Code with skills turned on.
+- **Office files and PDFs:** attach the file, or give a path when Claude can reach your files (Claude Code, or a connected folder). Claude's built-in document skills (docx, pptx, xlsx, pdf) handle the file work.
+- **Google Docs, Slides and Sheets:** the Google Drive or Google Docs connector. Without it, download the file as .docx/.pptx/.xlsx and attach it.
+- **Batch mode:** access to the folder (a local folder in Claude Code or a connected folder, or a Google Drive folder through the connector).
+- **Automatic update checks:** scheduled tasks in your Claude app. Without them, ask for a check by hand.
+
 ## Files
 
 ```
 skills/remove-ai-writing-signs/
-  SKILL.md   instructions for Claude, then the catalog of signs with fixes
-             and a snapshot of the guide's sections
+  SKILL.md   instructions for Claude (rewrite, check-only score, voice,
+             tone presets, documents, batch mode, report, updates), then
+             the catalog of signs with fixes, the Spanish section and a
+             snapshot of the guide's sections
+CHANGELOG.md   what changed in each version
 ```
 
 ## Install

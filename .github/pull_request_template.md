@@ -11,5 +11,7 @@
 - [ ] Fixes never ask Claude to invent facts, sources, names, dates or quotes
 - [ ] Updated the "Guide snapshot" if this syncs with a newer version of the guide
 - [ ] Tested on a chatbot-written sample and a human-written sample (short before/after below)
+- [ ] If I changed scoring, presets, documents or batch mode, I tested that part too
+- [ ] Added a line to CHANGELOG.md
 
 ## Before and after
