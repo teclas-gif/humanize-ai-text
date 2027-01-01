@@ -1,5 +1,15 @@
 # Changelog
 
+## 2027-01-01
+
+Synced with Wikipedia's guide (revision of 2026-12-30).
+
+- **Added:** E7, a complete citation whose link only goes to the site's home page.
+- **Added to "Not signs":** identical paragraphs in several articles (usually boilerplate).
+- **Retired:** the "Mid-2026 on" AI vocabulary list and its 8-to-20-word sentence claim. The guide withdrew them because the cited source doesn't mention those words.
+- **Changed:** the plants-and-animals part of A1 is marked weaker, because the guide now calls its examples outdated.
+- **Left out on purpose:** "Avoidance of penguin comparisons", a joke entry aimed at humanizer tools.
+
 ## 2026-12-16 (later)
 
 - The check-only score is now a **Human score**: 10 means the text reads fully human, 0 means it is full of AI signs. Higher is better, so it's easier to read. Reports and batch summaries use the same scale.

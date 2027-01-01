@@ -148,7 +148,7 @@ For teachers and reviewers: the report is about the text, not the person. Don't 
 The guide notes that some fixes have become tells of their own. While rewriting:
 
 - **Do not strip every dash.** Newer chatbots avoid em dashes and fall back on only commas and periods, and that sameness is now a sign. Use a mix of punctuation the way a person would: commas, parentheses, colons, semicolons, an occasional dash where it fits.
-- **Do not force every sentence into 8 to 20 words.** Very even, short, period-heavy sentences are a 2026 sign. Vary length naturally.
+- **Do not force every sentence into the same short length.** Text made only of even, short sentences reads as mechanical. Vary length naturally.
 - **Do not hunt synonyms.** Swapping a repeated word for a fancier one each time ("elegant variation") is an older AI sign. Repeat a plain word when it is the right word.
 - **Do not swap one AI word for a cousin.** Replacing "pivotal" with "crucial" or "showcase" with "highlight" trades one sign for another.
 - **Do not add a summary or conclusion** at the end.
@@ -204,7 +204,7 @@ Tags: **[W]** = mostly matters for Wikipedia or wiki markup. **[Old]** = common 
 ## A. Content
 
 ### A1. Puffed-up significance, legacy and broader trends
-- **Looks like:** statements that a detail "represents" or "contributes to" something bigger, even for mundane facts (etymology, population, a species' range). Sometimes a preamble admits the topic is minor, then claims importance anyway. With plants and animals: belaboring ecosystems, conservation status and preservation efforts. Recent models attach "this reflects the importance of..." to any fact found in a source.
+- **Looks like:** statements that a detail "represents" or "contributes to" something bigger, even for mundane facts (etymology, population, a species' range). Sometimes a preamble admits the topic is minor, then claims importance anyway. With plants and animals: belaboring ecosystems, conservation status and preservation efforts (the guide now marks its examples of this one as outdated, so treat it as weaker in recent text). Recent models attach "this reflects the importance of..." to any fact found in a source.
 - **Words to watch:** stands/serves as, is a testament/reminder, a crucial/pivotal/vital/significant/key role or moment, underscores/highlights its importance/significance, reflects broader, symbolizing its ongoing/enduring/lasting, contributing to the, setting the stage for, marking/shaping the, represents/marks a shift, key turning point, evolving landscape, focal point, indelible mark, deeply rooted, forms part of the wider, (this) distinction matters/is important because...
 - **Fix:** delete the significance claim, or replace it with the concrete fact that would show it (a date, a number, a named effect). If no fact supports it, cut it.
 
@@ -260,7 +260,7 @@ One or two may be chance; many, repeatedly, is one of the strongest tells. Take 
 - **2023 to mid-2024:** Additionally (to start a sentence), boasts (meaning "has"), bolstered, crucial, delve, emphasizing, enduring, garner, intricate/intricacies, interplay, key, landscape (abstract), meticulous/meticulously, pivotal, underscore (verb), tapestry (abstract), testament, valuable, vibrant.
 - **Mid-2024 to mid-2025:** align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highlighting, pivotal, showcasing, underscore, vibrant.
 - **Mid-2025 to mid-2026:** emphasizing, enhance, highlighting, showcasing (plus the notability wording in A3).
-- **Mid-2026 on:** challenge, clearer, dependable, echoed, foster, leverage, matters, multifaceted, practical, prioritize, quietly, steady, universally. These come with many periods and commas and short sentences kept around 8 to 20 words.
+- **Mid-2026 on:** no word list for now. The guide withdrew the one it had (challenge, clearer, dependable, echoed, foster, leverage, matters and others) on 2026-12-23 because its source did not mention those words. Do not count them as signs. For recent text, rely on the other signs, such as A4, A7, B3 and D2.
 - **Also:** deep dive, robust, showcase, highlight (verb). Grok overuses "scientific" words: causal, empirical, correlate, and still "underscore".
 - **Fix:** use the plain word or cut the word ("boasts" becomes "has"; "plays a pivotal role in" becomes what it does). Do not swap in another word from this list.
 
@@ -352,7 +352,8 @@ One or two may be chance; many, repeatedly, is one of the strongest tells. Take 
 - **E4. Malformed reference reuse**, references listed but never used, or used but never defined **[W]**.
 - **E5. Tracking parameters:** `utm_source=chatgpt.com`, `utm_source=openai`, `utm_source=copilot.com`, `referrer=grok.com` in URLs.
 - **E6. Outdated access dates** much older than the writing itself **[Old]**.
-- **Fix:** strip tracking parameters from URLs. Flag every link, DOI, ISBN or page reference you cannot confirm, and do not invent replacements. Remove unused references.
+- **E7. Complete citation, incomplete link:** the citation names a specific page, article or video, but its URL only goes to the site's home page (`example.com` instead of `example.com/article`).
+- **Fix:** strip tracking parameters from URLs. Flag every link, DOI, ISBN or page reference you cannot confirm, and every link that stops at a home page, and do not invent replacements. Remove unused references.
 
 ---
 
@@ -396,6 +397,7 @@ The guide says these are poor indicators. Leave them alone unless they are wrong
 - Transition words on their own (only a few, like a sentence-opening "Additionally", are overused).
 - Text without sources.
 - Correct formatting.
+- Identical paragraphs in several articles or pages: more likely pasted or shared boilerplate.
 
 ---
 
@@ -409,7 +411,7 @@ The guide is written about English text. Its own sister page in Portuguese warns
 
 ### Spanish (español)
 
-Status on 2026-12-16: Spanish Wikipedia has policies against LLM-written articles ("Wikipedia:Redacción con modelos de lenguaje grandes", speedy deletion criterion G12) and an essay on AI-written messages, but no guide to the signs. Sources for this section: the English guide's structural signs; the study *AI-Associated Lexical Shifts Across 34 Languages* (arXiv 2605.25358, 2026); an analysis of about 360 million AI-generated Spanish tokens by Natzir Turrado (reported by elEconomista.es, July 2024); and Spanish style norms (RAE, FundéuRAE). Confidence is marked for each group.
+Status on 2027-01-01: Spanish Wikipedia has policies against LLM-written articles ("Wikipedia:Redacción con modelos de lenguaje grandes", speedy deletion criterion G12) and an essay on AI-written messages, but no guide to the signs. Sources for this section: the English guide's structural signs; the study *AI-Associated Lexical Shifts Across 34 Languages* (arXiv 2605.25358, 2026); an analysis of about 360 million AI-generated Spanish tokens by Natzir Turrado (reported by elEconomista.es, July 2024); and Spanish style norms (RAE, FundéuRAE). Confidence is marked for each group.
 
 **S1. Spanish AI vocabulary** (measured; treat like B1: many together is the sign, one alone is not)
 - Verbs that announce importance: *destacar, subrayar, enfatizar, realzar*, and the noun *importancia* (rose in news writing across most of the 34 languages studied, Spanish included). Also *innovador*.
@@ -444,7 +446,7 @@ Status on 2026-12-16: Spanish Wikipedia has policies against LLM-written article
 
 ## Guide snapshot
 
-- **Snapshot taken:** 2026-12-16
+- **Snapshot taken:** 2027-01-01 (guide revision 1393990439, 2026-12-30)
 - **Guide's own note at that date:** the most common signs in newly AI-written text were Markdown, AI edit summaries, hedging disclaimers about sources, vague "connection or association", undue emphasis on identification in primary or tertiary sources, and chatbot notes in hidden HTML comments.
 - **Sections in the guide at that date** (compare with the live page to spot changes):
   - Caveats: AI detection tools; Your detection ability
@@ -453,7 +455,7 @@ Status on 2026-12-16: Spanish Wikipedia has policies against LLM-written article
   - Style
   - Communication intended for the user: Collaborative communication; Hedging disclaimers about source availability and recommended usage; Phrasal templates and placeholder text (Date placeholders; URL placeholders); Editing instructions/annotations in HTML comments
   - Markup irregularities
-  - Citations: Broken external links; Invalid DOI and ISBNs; DOIs that lead to unrelated articles; Book citations without page numbers or URLs; Incorrect or unconventional use of references; utm_source=; Named references declared in references section but unused in article body
+  - Citations: Broken external links; Complete citations with incomplete links; Invalid DOI and ISBNs; DOIs that lead to unrelated articles; Book citations without page numbers or URLs; Incorrect or unconventional use of references; utm_source=; Named references declared in references section but unused in article body
   - Comment-specific indicators
   - Edit summaries: Canned assurance of adherence to Wikipedia policies and guidelines; Specific mentions of "preserved" or "retained" information; Overemphasis on presence/reliability of citations; Overemphasis on parameter/template names and markup idiosyncracies; Reference to AfC review
   - Miscellaneous: Pronounced shift in writing style; "Submission statements" in AfC drafts; Pre-placed maintenance templates; Canned user pages; Permissions gaming
@@ -461,3 +463,4 @@ Status on 2026-12-16: Spanish Wikipedia has policies against LLM-written article
   - Signs of human writing: Age of text relative to ChatGPT launch; Ability to explain one's own editorial choices; Syntax
   - Ineffective indicators
   - Historical indicators: Promotional and advertisement-like language (2023 to 2025); Statements about knowledge cutoffs (2022 to 2023); Section summaries; Prompt refusal; Overuse of em dashes (2022 to September 2026); Abrupt cut offs; Outdated access-date parameters; Lexical diversity/elegant variation
+- **Left out on purpose:** "Avoidance of penguin comparisons" (under Language and grammar). An editor added it on 2026-12-17 with the note "take that, humanizers". It is a joke aimed at tools like this one, not an observed sign. Never add penguin comparisons to a text.
